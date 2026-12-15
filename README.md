@@ -5,8 +5,6 @@
 
 - 🔭 I’m currently working on **PT DAnS Multi Pro**
 
-- 👨‍💻 All of my projects are available at [https://setiawandedi05.github.io/](https://setiawandedi05.github.io/)
-
 - 📫 How to reach me **dssetiawan05@gmail.com**
 
 - 📄 Know about my experiences [https://setiawandedi05.github.io/](https://setiawandedi05.github.io/)
